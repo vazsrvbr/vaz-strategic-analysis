@@ -1,12 +1,14 @@
-# VAZ Strategic Analysis
+# Strategic Analysis
+
+Invoke as `@strategic-analysis`. [Source](https://github.com/vazsrvbr/strategic-analysis) · MIT. Replace previous installations to use the shorter name.
 
 A portable agent skill for evidence-based strategic decision-making: diagnosis, comparisons, independent challenge, specialist validation, and quality review.
 
 ## Usage
 
-Download a ZIP from [Releases](https://github.com/vazsrvbr/vaz-strategic-analysis/releases), extract it, and import the skill folder or copy the instructions from `SKILL.md` into a custom skill using the host's supported method. Exact installation and invocation vary by host; ZIP import and native multi-agent delegation are not guaranteed. The skill is designed for explicit invocation, with separate review passes as a fallback when delegation is unavailable.
+Download a ZIP from [Releases](https://github.com/vazsrvbr/strategic-analysis/releases), extract it, and import the skill folder or copy the instructions from `SKILL.md` into a custom skill using the host's supported method. Exact installation and invocation vary by host; ZIP import and native multi-agent delegation are not guaranteed. The skill is designed for explicit invocation, with separate review passes as a fallback when delegation is unavailable.
 
-Example request: “Use VAZ Strategic Analysis to compare three approaches to launching a small independent publication. Use only the project context I provided; recommend a reversible first test.”
+Example request: “Use Strategic Analysis to compare three approaches to launching a small independent publication. Use only the project context I provided; recommend a reversible first test.”
 
 Instructions are written in US English; user-facing responses follow the conversation language and register. The package contains only generic methods and a decision-record template, not project-specific context or credentials. Private sources and external changes require explicit authorization.
 

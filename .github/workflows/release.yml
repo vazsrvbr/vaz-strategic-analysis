@@ -19,6 +19,8 @@ jobs:
           name="${GITHUB_REPOSITORY##*/}"
           package="$RUNNER_TEMP/$name-$GITHUB_REF_NAME.zip"
           grep -Fx "name: $name" SKILL.md
+          grep -Fx "  repository: https://github.com/$GITHUB_REPOSITORY" SKILL.md
+          grep -Fx "  version: \"${GITHUB_REF_NAME#v}\"" SKILL.md
           git archive --format=zip --prefix="$name/" -o "$package" HEAD SKILL.md LICENSE README.md CHANGELOG.md templates
           unzip -t "$package"
           echo "PACKAGE=$package" >> "$GITHUB_ENV"

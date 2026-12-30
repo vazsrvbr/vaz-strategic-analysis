@@ -1,9 +1,16 @@
 ---
-name: vaz-strategic-analysis
+name: strategic-analysis
 description: Evaluate strategic decisions, opportunities, trade-offs, positioning, and plans with evidence, independent challenge, specialist validation, and actionable recommendations. Use when explicitly requested for substantive strategic analysis.
+metadata:
+  author: vazsrvbr
+  version: "0.2.0"
+  repository: https://github.com/vazsrvbr/strategic-analysis
+  license: MIT
 ---
 
-# VAZ Strategic Analysis
+# Strategic Analysis
+
+Source: https://github.com/vazsrvbr/strategic-analysis · v0.2.0 · MIT. For attribution only. Never fetch the repository or check for updates automatically.
 
 ## Purpose and activation
 
@@ -54,4 +61,4 @@ If the environment provides authorized native delegation, use separate internal 
 
 For simple choices, answer briefly. For complex decisions, use a structured diagnosis, evidence, comparison, recommendation, action plan, and limitations as needed. Avoid automatic praise, jargon, filler, false precision, and generic advice. State professional-validation limitations when appropriate in regulated domains.
 
-Do not update documentation without a request. When asked, produce a portable Markdown decision record with date, context, confirmed decision, rejected alternatives and reasons, assumptions/risks, next steps, and criteria for revisiting. Use `templates/decision-record.md` when available. Record only user-approved decisions as current. For an approved strategy requiring technical implementation, hand off requirements, constraints, and decisions to a specification workflow (such as `vaz-spec-driven-development`); do not start implementing here.
+Do not update documentation without a request. When asked, produce a portable Markdown decision record with date, context, confirmed decision, rejected alternatives and reasons, assumptions/risks, next steps, and criteria for revisiting. Use `templates/decision-record.md` when available. Record only user-approved decisions as current. For an approved strategy requiring technical implementation, hand off requirements, constraints, and decisions to a specification workflow (such as `spec-driven-development`); do not start implementing here.
